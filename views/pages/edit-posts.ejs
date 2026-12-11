@@ -1,0 +1,42 @@
+<html>
+    <body>
+        <h1>Edit Posts</h1>
+
+        <% if (posts.length === 0) { %>
+        <p>No posts to edit yet.</p>
+        <% } %>
+
+        <% posts.forEach(function(post) { %>
+        <form action="/edit-posts/<%= post.id %>" method="POST">
+            <% if (typeof _csrf !== 'undefined') { %>
+            <input type="hidden" name="_csrf" value="<%= _csrf %>">
+            <% } %>
+
+            <h3>Post #<%= post.id %> (<%= post.date %>)</h3>
+
+            <div>
+            <label for="title-<%= post.id %>">Title</label><br>
+            <input type="text" id="title-<%= post.id %>" name="title" value="<%= post.title %>" required>
+            </div>
+
+            <div>
+            <label for="summary-<%= post.id %>">Summary</label><br>
+            <input type="text" id="summary-<%= post.id %>" name="summary" value="<%= post.summary %>">
+            </div>
+
+            <div>
+            <label for="content-<%= post.id %>">Content</label><br>
+            <textarea id="content-<%= post.id %>" name="content" rows="6" cols="50" required><%= post.content %></textarea>
+            </div>
+
+            <button type="submit">Save Changes</button>
+        </form>
+        <form action="/delete-post/<%= post.id %>" method="POST" onsubmit="return confirm('Delete this post?');" style="margin-bottom: 2rem;">
+            <% if (typeof _csrf !== 'undefined') { %>
+            <input type="hidden" name="_csrf" value="<%= _csrf %>">
+            <% } %>
+            <button type="submit">Delete Post</button>
+        </form>
+        <% }); %>
+    </body>
+</html>

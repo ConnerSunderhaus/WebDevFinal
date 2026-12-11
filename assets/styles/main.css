@@ -1,0 +1,41 @@
+
+/* ONU COLORS */
+/* Primary: #f26b27  #f05032  #333132 */
+/* Secondary: #faf8f1  #fa9d1a  #56120f  #00ab67 #f696a1 #0b2a3f  */
+/* ONU FONTS */
+/* Primary: neutraface2 */
+/* Secondary: memphis  - ALL CAPS*/
+
+
+body {
+  margin: 10px;
+  font-family: neutraface2, sans-serif;
+  background-color: #faf8f1;
+}
+
+.navbar {
+  display: flex;
+  gap: 1.5rem;
+  padding: 1rem 2rem;
+  background-color: #333132;
+}
+
+.navbar a {
+  color: #f26b27;
+  text-decoration: none;
+  font-weight: 600;
+}
+
+.navbar a:hover {
+  text-decoration: underline;
+}
+
+.bloglist a {
+  color: #333132;
+  text-decoration: none;
+  font-weight: 600;
+}
+
+.bloglist a:hover {
+  text-decoration: underline;
+}

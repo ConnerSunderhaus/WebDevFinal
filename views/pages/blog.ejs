@@ -1,0 +1,14 @@
+<html> 
+    <body>
+        <h1>Blog</h1>
+
+        <ul class="blog-list">
+        <% posts.forEach(function(post) { %>
+            <li>
+            <a href="/blog/<%= post.id %>"><%= post.title %></a>
+            <p><%= post.summary %></p>
+            </li>
+        <% }); %>
+        </ul>
+    </body>
+</html>
