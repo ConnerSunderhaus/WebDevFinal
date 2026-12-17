@@ -21,13 +21,14 @@ module.exports.routes = {
 
   '/': { view: 'pages/homepage' },
   '/blog/new-post': { view: 'pages/new-post' },
-  'GET /blog': 'BlogController.list',
-  'GET /blog/:id': 'BlogController.show',
-  'GET /new-post': 'BlogController.form',
-  'POST /new-post': 'BlogController.create',
-  'GET /edit-posts': 'BlogController.editlist',
-  'POST /edit-posts/:id': 'BlogController.update',
-  'POST /delete-post/:id': 'BlogController.destroy',
+  '/syllabus': { view: 'pages/syllabus' },
+  'GET /blog': {action: 'blog/list'},
+  'GET /blog/:id': {action: 'blog/show'},
+  'GET /new-post': {action: 'blog/form'},
+  'POST /new-post': {action: 'blog/create'},
+  'GET /edit-posts': {action: 'blog/editlist'},
+  'POST /edit-posts/:id': {action: 'blog/update'},
+  'POST /delete-post/:id': {action: 'blog/destroy'},
 
   /***************************************************************************
   *                                                                          *

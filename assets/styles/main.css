@@ -8,9 +8,21 @@
 
 
 body {
-  margin: 10px;
+  margin: 0px;
   font-family: neutraface2, sans-serif;
-  background-color: #faf8f1;
+  background-color: #ffffff;
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+  min-width: 100vw;
+}
+
+content {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  height: fit-content;
 }
 
 .navbar {
@@ -26,16 +38,223 @@ body {
   font-weight: 600;
 }
 
+.navbar a.active {
+  color: #ffffff;
+}
+
 .navbar a:hover {
   text-decoration: underline;
 }
 
-.bloglist a {
-  color: #333132;
+blog {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: 40vw;
+  height: fit-content;
+  text-align: center;
+}
+
+blog h1 {
+  color: #f26b27;
+  font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+  font-size: 4rem;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+
+}
+
+blog ul {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: 40vw;
+  list-style-type: none;
+  padding: 0;
+}
+
+blog li {
+  margin: 1rem 0;
+  padding: 1rem;
+  width: 100%;
+  height: fit-content;
+  text-align: center;
+  border: 3px solid #333132;
+  border-radius: 10px;
+}
+
+blog a {
+  color: #f26b27;
   text-decoration: none;
   font-weight: 600;
+  font-size: 2rem;
 }
 
 .bloglist a:hover {
   text-decoration: underline;
+}
+
+postedBlog {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: 100vw;
+  max-width: 80vw;
+  height: fit-content;
+  text-align: left;
+}
+
+postedBlog h1 {
+  color: #f26b27;
+  font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  font-size: 3rem;
+}
+
+.footer {
+  background-color: #333132;
+  color:#faf8f1;
+  display: flex;
+  flex-direction: column;
+  text-align: center;
+  align-content: flex-end;
+}
+
+.footer a {
+  color: #f26f27;
+  text-decoration: none;
+  font-weight: 600;
+}
+
+.footer a:hover {
+  text-decoration: underline;
+}
+.footer div {
+  margin: 0.5rem 0;
+}
+
+.coding-image {
+  max-width: 50%;
+  height: auto;
+  display: flex-wrap;
+  margin: 0 auto;
+}
+
+homepage {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: center;
+  padding: 2rem;
+  gap: 2rem;
+}
+
+.homepage-https-img {
+  min-width: 200px;
+  max-width: 80%;
+  height: auto;
+  display: flex-wrap;
+  align-items: center;
+  margin: 10px auto;
+}
+
+.homepage-CRUD-img {
+  min-width: 200px;
+  max-width: 80%;
+  height: auto;
+  align-items: center;
+  display: flex-wrap;
+  margin: 10px auto;
+}
+
+homepage h1 {
+  color: #f26b27;
+  font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+  font-size: 4rem;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+homepage left-column {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: 40vw;
+  height: 100vh;
+  flex: 1
+}
+
+homepage right-column {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: 40vw;
+  height: fit-content;
+  flex: 1
+}
+
+homepage card {
+  border: 3px solid #333132;
+  border-radius: 10px;
+  padding: 1rem;
+  margin: 1rem;
+  width: 100%;
+  text-align: left;
+}
+homepage card h3 {
+  color: #f26b27;
+  font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+  font-size: 1.5rem;
+  margin-bottom: 0.5rem;
+}
+
+@media (max-width: 768px) {
+  homepage {
+    flex-direction: column;
+    text-align: center;
+  }
+}
+
+new-post h1 {
+  color: #f26b27;
+  font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+  font-size: 3rem;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+new-post div {
+  margin: 1rem 0;
+}
+
+edit-posts h1 {
+  color: #f26b27;
+  font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+  font-size: 3rem;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+
+syllabus {
+  padding: 1rem;
+  min-width: 360px; 
+  max-width: 95vw;
+}
+
+syllabus, syllabus td{
+  color: #231F20;
+  background-color: #ffffff;
+}
+
+syllabus h1, syllabus h2, syllabus h3, syllabus table, syllabus th{
+  color: #F36532;
+  font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
 }

@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html>
   <head>
-    <title>New Sails App</title>
+    <title>Web Development</title>
 
     <!-- Viewport mobile tag for sensible mobile support -->
     <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1">
@@ -44,18 +44,26 @@
         // not including new-posts and edit-posts because they are a secret hehe
         { href: '/', label: 'Home' },
         { href: '/blog', label: 'Blog' },
-        
+        { href: '/syllabus', label: 'Syllabus' },        
       ];
     %>
 
     <nav class="navbar">
       <% navLinks.forEach(function(link) { %>
-        <% if (req.path !== link.href) { %>
-          <a href="<%= link.href %>"><%= link.label %></a>
-        <% } %>
+        <% const isActive = link.href === '/' ? req.path === '/' : req.path.startsWith(link.href); %>
+        <a href="<%= link.href %>" class="<%= isActive ? 'active' : '' %>">
+          <%= link.label %>
+        </a>
       <% }); %>
     </nav>
-    <%- body %>
+    <content>
+      <%- body %>
+    </content>
+    <footer class="footer">
+      <div>Made by Conner Sunderhaus | <a href="mailto:c-sunderhaus@onu.edu">c-sunderhaus@onu.edu</a></div>
+      <div>Course instructor: Dr. Ian Kropp | <a href="https://iankropp.com/">Iankropp.com</a> | <a href="mailto:ian.kropp@onu.edu">ian.kropp@onu.edu</a></div>
+      <div>2026 Web Development Blog</div>
+    </footer>
 
 
 

@@ -1,14 +1,13 @@
-<html> 
-    <body>
-        <h1>Blog</h1>
+<blog>
+    <h1>Web Development Blogs</h1>
+    <h2> Find the latest news and insights on YOUR web development class.</h2>
 
-        <ul class="blog-list">
-        <% posts.forEach(function(post) { %>
-            <li>
-            <a href="/blog/<%= post.id %>"><%= post.title %></a>
-            <p><%= post.summary %></p>
-            </li>
-        <% }); %>
-        </ul>
-    </body>
-</html>
+    <ul class="blog-list">
+    <% posts.forEach(function(post) { %>
+        <li>
+        <a href="/blog/<%= post.id %>"><%= post.title %></a>
+        <p><%= post.summary %></p>
+        </li>
+    <% }); %>
+    </ul>
+</blog>
