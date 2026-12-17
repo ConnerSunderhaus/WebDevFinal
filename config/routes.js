@@ -20,7 +20,6 @@ module.exports.routes = {
   ***************************************************************************/
 
   '/': { view: 'pages/homepage' },
-  '/blog/new-post': { view: 'pages/new-post' },
   '/syllabus': { view: 'pages/syllabus' },
   'GET /blog': {action: 'blog/list'},
   'GET /blog/:id': {action: 'blog/show'},

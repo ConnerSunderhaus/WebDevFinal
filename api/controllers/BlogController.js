@@ -58,7 +58,7 @@ module.exports = {
   // POST /edit-posts/:id
   update: async function (req, res) {
 
-    // checks for correct ID format, A NUMBERRR
+    // checks for correct ID format, A NUMBER
     if (isNaN(Number(req.params.id))) {
       return res.notFound();
     }
